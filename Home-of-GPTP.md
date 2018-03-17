@@ -1,4 +1,4 @@
-## **Welcome to the gptp wiki!**
+## **Welcome to the gptp wiki**
 
 ### **Must Have features**
 
