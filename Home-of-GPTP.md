@@ -1,6 +1,6 @@
 **# Welcome to the gptp wiki!**
 
-**## Must Have features**
+## **Must Have features**
 
 * Be able to send and receive chat messages through the websocket interface
 * See who else is there (use GET /users API call)
